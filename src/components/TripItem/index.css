@@ -1,0 +1,85 @@
+.dark-tripItemContainer {
+  border: 1px solid white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+.light-tripItemContainer {
+  border: 1px solid #1316185e;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  width: 100%;
+  padding: 20px;
+}
+
+.dark-myTripsPlace {
+  font-family: 'Roboto';
+  font-size: 17px;
+  color: white;
+}
+
+.light-myTripsPlace {
+  color: #334155;
+  font-family: 'Roboto';
+  font-size: 17px;
+}
+
+.date-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media screen and (min-width: 768px) {
+  .date-container {
+    align-items: flex-start;
+  }
+  .light-myTripsPlace {
+    font-size: 22px;
+  }
+  .dark-myTripsPlace {
+    font-size: 22px;
+  }
+}
+.light-cancelBtn {
+  outline: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: 'Roboto';
+  color: #2563eb;
+  background-color: transparent;
+  border: 1px solid #2563eb;
+}
+
+.dark-cancelBtn {
+  outline: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: 'Roboto';
+  color: white;
+  background-color: transparent;
+  border: 1px solid white;
+}
+
+.dark-dateText {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+}
+
+.light-dateText {
+  color: #334155;
+  font-family: 'Roboto';
+  font-size: 15px;
+}

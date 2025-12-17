@@ -1,0 +1,414 @@
+.dark-bookNewTripAppContainer {
+  background-color: black;
+  height: 100vh;
+  background-size: cover;
+}
+
+.light-bookNewTripAppContainer {
+  height: 100vh;
+  background-color: white;
+  background-size: cover;
+}
+.select-container {
+  width: 100%;
+  margin: 15px;
+  border-radius: 15px;
+  height: 40px;
+}
+.confirm-details {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  line-height: 1.5;
+}
+
+.buttons-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.guests-input-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.guests-input-text {
+  display: flex;
+  flex-direction: column;
+}
+.input-control-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width: 100px;
+}
+
+hrLine {
+  border: 1px solid #e2e8f0;
+}
+
+.travel-check-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.control-btn {
+  cursor: pointer;
+  outline: none;
+  font-family: 'Roboto';
+  font-size: 15px;
+  width: 30px;
+  height: 30px;
+  border-radius: 30px;
+  color: #1e293b;
+  background-color: white;
+  border: 1px solid #cbd5e1;
+}
+
+.previous-btn {
+  cursor: pointer;
+  outline: none;
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #2563eb;
+  background-color: #dbeafe;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  margin-right: 20px;
+}
+
+.dark-bookNewTripMainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 20px;
+}
+
+.light-bookNewTripMainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 0px;
+}
+.lgsideBar {
+  display: none;
+}
+.smHrLineBar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  list-style-type: none;
+}
+.active-hr-line {
+  border: 1px solid #2563ebcc;
+  width: 50px;
+  margin-right: 15px;
+  border-radius: 10px;
+}
+.hr-line {
+  border: 1px solid #e7e7e7;
+  width: 50px;
+  margin-right: 15px;
+  border-radius: 10px;
+}
+
+.bookNewTrip-btn {
+  font-size: 15px;
+  font-family: 'Roboto';
+  color: white;
+  background-color: #2563eb;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.success-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.dark-successContainerHeading {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: white;
+}
+
+.light-successContainerDescription {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #334155;
+}
+
+.dark-successContainerDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+}
+.light-successContainerDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #475569;
+}
+
+.tick-icon-success {
+  width: 70px;
+  height: 70px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  padding: 30px;
+}
+.error-text {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #ef4444;
+  margin: 0px;
+}
+
+.dark-labelName {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+  margin-bottom: 5px;
+}
+.light-labelName {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #334155;
+  margin-bottom: 5px;
+}
+.input-text-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  width: 100%;
+  border-radius: 15px;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.input-text {
+  width: 100%;
+  height: 30px;
+  border: none;
+  outline: none;
+  color: #5c6777;
+}
+
+.name-empty {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #ef4444;
+  width: 100%;
+  height: 30px;
+  border: none;
+  outline: none;
+}
+
+.error-text-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 1px solid #ef4444;
+  border-radius: 10px;
+}
+
+.dark-formHeading {
+  font-family: 'Roboto';
+  font-size: 20px;
+  margin-bottom: 0px;
+  color: white;
+}
+.light-formHeading {
+  font-family: 'Roboto';
+  font-size: 20px;
+  margin-bottom: 0px;
+  color: #334155;
+}
+.dark-formDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+}
+.light-formDescription {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #5c6777;
+}
+.dark-confirmDetailsHeading {
+  font-family: 'Roboto';
+  font-size: 20px;
+  margin-bottom: 0px;
+  color: white;
+  margin-top: 0px;
+}
+
+.light-confirmDetailsHeading {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #334155;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+.dark-confirmDetailsDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+.light-confirmDetailsDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #475569;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+@media screen and (min-width: 768px) {
+  .dark-confirmDetailsHeading {
+    color: #1e293b;
+  }
+  .dark-confirmDetailsDescription {
+    color: #475569;
+  }
+  .light-formDescription {
+    color: white;
+  }
+  .light-formHeading {
+    color: white;
+  }
+
+  .dark-labelName {
+    color: #334155;
+  }
+  .dark-successContainerDescription {
+    color: #475569;
+  }
+  .dark-successContainerHeading {
+    color: #334155;
+  }
+  .success-container {
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    align-self: center;
+    margin-left: 80px;
+    margin-right: 40px;
+    width: 60%;
+  }
+
+  .dark-bookNewTripMainContainer {
+    background-color: rgb(60, 59, 59);
+    border-radius: 15px;
+    margin-top: 80px;
+    margin-left: 200px;
+    height: 70%;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+    align-self: center;
+  }
+  .light-bookNewTripMainContainer {
+    align-self: center;
+    background-color: #304766;
+    flex-direction: row;
+    border-radius: 15px;
+    margin-top: 80px;
+    margin-left: 200px;
+    height: 70%;
+    align-items: center;
+    width: 60%;
+    padding: 0px;
+  }
+  .light-bookNewTripAppContainer {
+    background-color: #f1f5f9;
+    align-items: center;
+  }
+  .lgsideBar {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    height: 100%;
+    background-color: white;
+    width: 30%;
+    margin: 0px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    padding: 40px;
+    list-style-type: none;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  .sideBarLgItem {
+    display: flex;
+    align-items: center;
+  }
+  .tick-icon {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+  }
+  .number-active-icon {
+    border-radius: 15px;
+    height: 30px;
+    width: 30px;
+    color: white;
+    background-color: #2563eb;
+    text-align: center;
+    margin-right: 10px;
+  }
+  .number-icon {
+    border-radius: 15px;
+    height: 30px;
+    width: 30px;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    margin-right: 10px;
+    text-align: center;
+  }
+  .step-active-name {
+    font-family: 'Roboto';
+    font-size: 15px;
+    color: #2563eb;
+  }
+  .step-name {
+    font-family: 'Roboto';
+    font-size: 15px;
+    color: #334155;
+  }
+  .smHrLineBar {
+    display: none;
+  }
+  .form-container {
+    align-items: center;
+  }
+}

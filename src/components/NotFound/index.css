@@ -1,0 +1,46 @@
+.dark-notFoundAppContainer {
+  background-color: black;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.light-notFoundAppContainer {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.NotFound-main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dark-notFoundHeading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: white;
+}
+.light-notFoundHeading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: #334155;
+}
+
+.dark-notFoundDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+}
+
+.light-notFoundDescription {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #334155ccd;
+}
